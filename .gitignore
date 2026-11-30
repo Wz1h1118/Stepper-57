@@ -1,0 +1,16 @@
+# Keil MDK 编译产物（保留可直接烧录的 hex）
+Output/*
+!Output/Stepper57_F103.hex
+Listings/
+
+# Keil 用户个人配置文件
+*.uvguix.*
+*.uvoptx
+*.scvd
+
+# TJC 参考样例工程（非本项目）
+HMI/_ref/
+
+# Windows
+Thumbs.db
+Desktop.ini
